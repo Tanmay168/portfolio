@@ -12,3 +12,4 @@ I am a software developer learning modern technologies.
 - MySQL
 - Git
 - GitHub
+
